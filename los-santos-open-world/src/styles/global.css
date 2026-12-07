@@ -1,0 +1,99 @@
+:root {
+  --gold: #f0c24b;
+  --gold-bright: #ffd96a;
+  --gold-deep: #d9a92e;
+  --ink: #e9eff6;
+  --muted: #93a1b0;
+  --panel: rgba(8, 13, 20, 0.72);
+  --panel-solid: #0b111a;
+  --line: rgba(255, 255, 255, 0.1);
+  --danger: #ff6a55;
+  --green: #6fe3c0;
+  --blue: #7fc7ff;
+  font-family: 'Bahnschrift', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #05080d;
+  color: var(--ink);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  user-select: none;
+}
+
+.app {
+  position: fixed;
+  inset: 0;
+}
+
+.game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  touch-action: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(240, 194, 75, 0.35);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes notificationIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulseGold {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
